@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Live Score Widget - Tamasha App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+    }
+    h1, h2 {
+      color: #1a73e8;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    .widget-container {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>How to Add Tamasha Cricket Live Score Widget</h1>
+
+  <ol>
+    <li>
+      <strong>Visit the Widget Page:</strong>
+      <p>
+        Go to <a href="https://tamashaapp.com/cricket-live-score-widgets/" target="_blank">Tamasha Cricket Live Score Widgets</a>.
+      </p>
+    </li>
+    <li>
+      <strong>Choose a Widget:</strong>
+      <p>Select the widget style you like: compact, full scoreboard, or series-specific.</p>
+    </li>
+    <li>
+      <strong>Copy the Embed Code:</strong>
+      <p>Click “Get Code” or “Embed” and copy the HTML/JavaScript snippet.</p>
+    </li>
+    <li>
+      <strong>Paste the Code into Your Website:</strong>
+      <p>Insert it where you want the widget to appear.</p>
+      <pre>
+&lt;!-- Tamasha Cricket Live Score Widget --&gt;
+&lt;div id="tamasha-cricket-widget"&gt;&lt;/div&gt;
+&lt;script src="https://tamashaapp.com/widgets/cricket.js"&gt;&lt;/script&gt;
+      </pre>
+    </li>
+    <li>
+      <strong>Save and Publish:</strong>
+      <p>Save your HTML and publish your website. The widget will update automatically.</p>
+    </li>
+    <li>
+      <strong>Customize (Optional):</strong>
+      <p>You can adjust size, colors, or filter by series directly in the embed code.</p>
+    </li>
+  </ol>
+
+  <div class="widget-container">
+    <h2>Example Widget:</h2>
+    <!-- Tamasha Cricket Live Score Widget -->
+    <div id="tamasha-cricket-widget"></div>
+    <script src="https://tamashaapp.com/widgets/cricket.js"></script>
+  </div>
+
+</body>
+</html>
